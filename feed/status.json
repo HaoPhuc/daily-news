@@ -1,22 +1,23 @@
 {
- "updated": "2026-12-20T23:31:04+00:00",
+ "updated": "2026-12-21T05:34:21+00:00",
  "feeds": {
   "Fusion Industry Association": {
    "sector": "fusion",
    "url": "https://www.fusionindustryassociation.org/feed/",
-   "ok": true,
-   "entries": 10,
+   "ok": false,
+   "entries": 0,
    "new": 0,
    "last_ok": "2026-12-20T23:31:04+00:00",
-   "fail_streak": 0
+   "fail_streak": 1,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   "GN EUROfusion": {
    "sector": "fusion",
    "url": "https://news.google.com/rss/search?q=EUROfusion+OR+%22Wendelstein+7-X%22+OR+%22JT-60SA%22+OR+%22Max+Planck+Institute+for+Plasma+Physics%22+OR+DIFFER+fusion+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 8,
+   "entries": 9,
    "new": 1,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "ITER": {
@@ -25,7 +26,7 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "DIFFER": {
@@ -34,7 +35,7 @@
    "ok": true,
    "entries": 3,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "World Nuclear News": {
@@ -43,25 +44,25 @@
    "ok": true,
    "entries": 51,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN fusion energy": {
    "sector": "fusion",
    "url": "https://news.google.com/rss/search?q=%22fusion+energy%22+OR+tokamak+OR+stellarator+OR+%22fusion+power%22+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 8,
-   "new": 1,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 10,
+   "new": 2,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN fusion companies": {
    "sector": "fusion",
    "url": "https://news.google.com/rss/search?q=%22Commonwealth+Fusion%22+OR+%22Helion+Energy%22+OR+%22Tokamak+Energy%22+OR+%22Proxima+Fusion%22+OR+%22General+Fusion%22+OR+%22TAE+Technologies%22+OR+ITER+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 11,
+   "entries": 8,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Bits&Chips": {
@@ -70,7 +71,7 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Semiconductor Engineering": {
@@ -79,16 +80,16 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN EE Times": {
    "sector": "semis",
    "url": "https://news.google.com/rss/search?q=site%3Aeetimes.com+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 7,
+   "entries": 5,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Tom's Hardware EUV": {
@@ -97,16 +98,16 @@
    "ok": true,
    "entries": 50,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN ASML": {
    "sector": "semis",
    "url": "https://news.google.com/rss/search?q=ASML+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 100,
-   "new": 2,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 82,
+   "new": 1,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN chip export controls": {
@@ -115,25 +116,25 @@
    "ok": true,
    "entries": 100,
    "new": 40,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN foundries": {
    "sector": "semis",
    "url": "https://news.google.com/rss/search?q=TSMC+OR+%22Intel+Foundry%22+OR+%22Samsung+Foundry%22+OR+%22High-NA%22+OR+EUV+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 45,
-   "new": 5,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 50,
+   "new": 14,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN Brainport (nl)": {
    "sector": "semis",
    "url": "https://news.google.com/rss/search?q=ASML+OR+Brainport+OR+NXP+OR+%22VDL%22+OR+Prodrive+when%3A2d&hl=nl&gl=NL&ceid=NL%3Anl",
    "ok": true,
-   "entries": 55,
-   "new": 8,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 54,
+   "new": 5,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Google DeepMind": {
@@ -142,7 +143,7 @@
    "ok": true,
    "entries": 100,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "OpenAI": {
@@ -151,7 +152,7 @@
    "ok": true,
    "entries": 1481,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Hugging Face blog": {
@@ -160,7 +161,7 @@
    "ok": true,
    "entries": 100,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "MIT Technology Review AI": {
@@ -169,7 +170,7 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "The Decoder": {
@@ -178,25 +179,25 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN AI models": {
    "sector": "ai",
    "url": "https://news.google.com/rss/search?q=AI+model+launch+OR+%22new+model%22+OpenAI+OR+Anthropic+OR+Google+OR+DeepSeek+OR+Mistral+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 58,
-   "new": 11,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 63,
+   "new": 19,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN AI for science": {
    "sector": "ai",
    "url": "https://news.google.com/rss/search?q=%22AI+for+science%22+OR+%22machine+learning%22+physics+OR+%22AI%22+materials+discovery+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 3,
-   "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 4,
+   "new": 1,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "NVIDIA Technical Blog": {
@@ -205,7 +206,7 @@
    "ok": true,
    "entries": 100,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "HPCwire": {
@@ -215,7 +216,7 @@
    "entries": 0,
    "new": 0,
    "last_ok": "2026-12-02T13:51:13+00:00",
-   "fail_streak": 38,
+   "fail_streak": 39,
    "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "GN simulation software": {
@@ -224,16 +225,16 @@
    "ok": true,
    "entries": 3,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN ML surrogates": {
    "sector": "simulation",
    "url": "https://news.google.com/rss/search?q=%22surrogate+model%22+OR+%22physics-informed%22+OR+%22neural+operator%22+OR+PhysicsNeMo+OR+%22AI+simulation%22+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "entries": 2,
-   "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "entries": 5,
+   "new": 3,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "IEEE Spectrum": {
@@ -242,7 +243,7 @@
    "ok": true,
    "entries": 30,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN lidar sensors": {
@@ -251,7 +252,7 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN actuators humanoid parts": {
@@ -260,7 +261,7 @@
    "ok": true,
    "entries": 2,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "TechCrunch": {
@@ -269,7 +270,7 @@
    "ok": true,
    "entries": 20,
    "new": 1,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "The Verge": {
@@ -277,8 +278,8 @@
    "url": "https://www.theverge.com/rss/index.xml",
    "ok": true,
    "entries": 10,
-   "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "new": 1,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Ars Technica": {
@@ -287,7 +288,7 @@
    "ok": true,
    "entries": 20,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN big tech": {
@@ -295,8 +296,8 @@
    "url": "https://news.google.com/rss/search?q=Apple+OR+Microsoft+OR+Alphabet+OR+Amazon+OR+Meta+OR+Nvidia+earnings+OR+deal+OR+antitrust+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "entries": 100,
-   "new": 11,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "new": 10,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "The Robot Report": {
@@ -305,7 +306,7 @@
    "ok": true,
    "entries": 15,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "IEEE Spectrum robotics": {
@@ -314,7 +315,7 @@
    "ok": true,
    "entries": 30,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Robohub": {
@@ -323,7 +324,7 @@
    "ok": true,
    "entries": 75,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "GN humanoids": {
@@ -331,8 +332,8 @@
    "url": "https://news.google.com/rss/search?q=humanoid+robot+OR+%22Figure+AI%22+OR+%22Boston+Dynamics%22+OR+%221X%22+OR+Unitree+OR+Optimus+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "entries": 100,
-   "new": 6,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "new": 15,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "SpaceNews": {
@@ -341,7 +342,7 @@
    "ok": true,
    "entries": 11,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "NASASpaceflight": {
@@ -350,7 +351,7 @@
    "ok": true,
    "entries": 10,
    "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "Spaceflight Now": {
@@ -358,8 +359,8 @@
    "url": "https://spaceflightnow.com/feed/",
    "ok": true,
    "entries": 10,
-   "new": 0,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "new": 1,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   },
   "ESA": {
@@ -369,7 +370,7 @@
    "entries": 0,
    "new": 0,
    "last_ok": "2026-11-04T19:43:59+00:00",
-   "fail_streak": 109,
+   "fail_streak": 110,
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "GN launches": {
@@ -377,8 +378,8 @@
    "url": "https://news.google.com/rss/search?q=SpaceX+OR+Starship+OR+%22Blue+Origin%22+OR+%22New+Glenn%22+OR+Ariane+OR+ESA+launch+when%3A2d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "entries": 100,
-   "new": 27,
-   "last_ok": "2026-12-20T23:31:04+00:00",
+   "new": 26,
+   "last_ok": "2026-12-21T05:34:21+00:00",
    "fail_streak": 0
   }
  }
